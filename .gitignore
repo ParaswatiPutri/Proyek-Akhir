@@ -1,0 +1,15 @@
+# Data hasil generator (~200 MB) - TIDAK dikumpulkan (PDF Bagian 9), cukup generator + NPM
+data_proyek/
+
+# Artefak Spark / Jupyter lokal
+.ipynb_checkpoints/
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoint*/
+*_checkpoint/
+__pycache__/
+
+# Ekspor sementara / video besar
+*.mp4
+*.tmp

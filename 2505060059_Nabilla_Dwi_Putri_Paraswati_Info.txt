@@ -1,0 +1,11 @@
+Proyek Akhir Praktikum Big Data - TidarMart Data Platform
+Nama  : Nabilla Dwi Putri Paraswati
+NPM   : 2505060059
+
+Keluaran generator (python generator_data_proyek.py):
+[TEMPEL DI SINI 4 BARIS OUTPUT TERMINAL DARI VM ANDA, contoh format:]
+NPM 2505060059 | SEED 60059 | VARIAN pertanyaan bisnis = 0
+Transaksi (batch) : 2,010,000 baris di 4 berkas
+Pelanggan          : 50.000 | Produk: 5.000 | Stream: 20 berkas x 5.000 baris
+
+Tautan repositori : [ISI LINK GITHUB BILA ADA]
